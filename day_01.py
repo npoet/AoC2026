@@ -15,7 +15,7 @@ top_three = (
     .head(3)
 )
 
-product_top = top_three[0] * top_three[1] * top_three[2]
+product_top = top_three.product()
 
 ############
 # PART TWO #
@@ -30,7 +30,7 @@ bottom_three = (
     .head(3)
 )
 
-product_bottom = bottom_three[0] * bottom_three[1] * bottom_three[2]
+product_bottom = bottom_three.product()
 
 
 if __name__ == "__main__":
